@@ -2,7 +2,7 @@
 # To learn more about the format of this file, see https://docs.trunk.io/reference/trunk-yaml
 version: 0.1
 cli:
-  version: 1.29.0
+  version: 1.31.0
   options:
     - commands: [ALL]
       args: --monitor=false
@@ -42,17 +42,17 @@ lint:
     - grype
   enabled:
     - actionlint@1.7.12
-    - checkov@3.4.14
-    - eslint@10.16.0
+    - checkov@3.4.15
+    - eslint@10.17.0
     - git-diff-check
     - markdownlint@0.50.1
-    - osv-scanner@2.7.1
+    - osv-scanner@2.8.0
     - oxipng@10.2.1
     - pinact@5.0.2
-    - prettier@3.10.2
-    - sqlfluff@4.6.0
+    - prettier@3.10.3
+    - sqlfluff@4.6.1
     - taplo@0.10.0
-    - trufflehog@3.100.1
+    - trufflehog@3.100.2
     - yamllint@1.38.0
   ignore:
     # docs/notes/*.sql은 유지되는 코드가 아니라 한 번 실행하고 남긴 기록이다(중복 병합,
